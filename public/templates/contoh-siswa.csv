@@ -1,0 +1,4 @@
+nama_lengkap,nama_panggilan,jenjang,kelas,label_kelas,sekolah,kode_tutor,nama_orang_tua,username_orang_tua,password_orang_tua
+Contoh Siswa Satu,Satu,PAUD,0,TK B,TK Contoh,UL,Ibu Contoh,ortu.satu,passwordku1
+Contoh Siswa Dua,Dua,SD,4,Kelas 4A,SD Contoh,IR;DN,Bapak Contoh,ortu.dua,
+Contoh Siswa Tiga,Tiga,SMA,11,XI IPA 2,SMA Contoh,,,,

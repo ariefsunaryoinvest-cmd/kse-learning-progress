@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { -webkit-text-size-adjust: 100%; }
+body { min-height: 100vh; }
+:focus-visible { outline: 2px solid #0080B0; outline-offset: 2px; }
